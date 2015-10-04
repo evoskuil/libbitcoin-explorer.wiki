@@ -49,3 +49,19 @@ $ bx seed | bx hd-new | bx hd-to-ec
 xprv9s21ZrQH143K2uREj44qaJdyaaStTzV4SdfZbKHsSPHkL92aHxXQuxaZQ8pcvYVX2NvosgjGhJ38r7V7dEmUqaDJm9mtKPNx1mNbGLtmjGw
 ffcfba33f9595f45e9b35ba6166c2fc801b056be83586e6c4a049ed6829f9bb5
 ```
+### Example 4
+testnet private key, --public_version 70617039 --secret_version 70615956
+```sh
+$ bx hd-to-ec -p 70617039 -s 70615956 tprv8ZgxMBicQKsPeQXeTomURYYS8ZhysPog3wXLPwStJ9LeiPeGvypYe4y6HhWadxZi4BB2dLSAMXVkoRi8AoeNXmjETeYFiyRi56BhFnkm9uh
+```
+```
+8ed1d17dabce1fccbbe5e9bf008b318334e5bcc78eb9e7c1ea850b7eb0ddb9c8
+```
+### Example 5
+testnet public key, --public_version 70617039 --secret_version 70615956
+```sh
+$ bx hd-to-ec -p 70617039 -s 70615956 tpubD9LPrAppw4effqYLPzG23WU3QwanZ63hVPcJXThtDrLL8NeB7qx1rZ1Lage8GLtHHjiJMNFhMS1pL6xBiM2MwpmBpZbDLXZxfUFEg9Fvh4t
+```
+```
+029220af53b11605932e6101c962bdc752a234c6b0c2f0c398844e47b75503a692
+```
