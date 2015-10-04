@@ -3,7 +3,8 @@ Convert a HD (BIP32) public or private key to the equivalent EC public or privat
 $ bx hd-to-ec --help
 ```
 ```
-Usage: bx hd-to-ec [-h] [--config VALUE] [HD_KEY]                        
+Usage: bx hd-to-ec [-h] [--config VALUE] [--public_version VALUE]        
+[--secret_version VALUE] [HD_KEY]                                        
 
 Info: Convert a HD (BIP32) public or private key to the equivalent EC    
 public or private key.                                                   
@@ -12,6 +13,10 @@ Options (named):
 
 -c [--config]        The path to the configuration settings file.        
 -h [--help]          Get a description and instructions for this command.
+-p [--public_version] The expected version for an HD public key, defaults 
+                     to 76067358.                                        
+-s [--secret_version] The expected version for an HD private key, defaults
+                     to 76066276.                                        
 
 Arguments (positional):
 
