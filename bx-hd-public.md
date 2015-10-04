@@ -3,8 +3,8 @@ Derive a child HD (BIP32) public key from another HD public or private key.
 $ bx hd-public --help
 ```
 ```
-Usage: bx hd-public [-dh] [--config VALUE] [--index VALUE] [--version    
-VALUE] [HD_KEY]                                                          
+Usage: bx hd-public [-dh] [--config VALUE] [--index VALUE]               
+[--public_version VALUE] [--secret_version VALUE] [HD_KEY]               
 
 Info: Derive a child HD (BIP32) public key from another HD public or     
 private key.                                                             
@@ -15,13 +15,15 @@ Options (named):
 -d [--hard]          Signal to create a hardened key.                    
 -h [--help]          Get a description and instructions for this command.
 -i [--index]         The HD index, defaults to zero.                     
--v [--version]       The desired HD public key version, defaults to      
-                     76067358. This is used when the HD key is private.  
+-p [--public_version] The expected version for an HD public key, defaults 
+                     to 76067358.                                        
+-s [--secret_version] The expected version for an HD private key, defaults
+                     to 76066276.                                        
 
 Arguments (positional):
 
 HD_KEY               The parent HD public or private key. If not         
-                     specified the key is read from STDIN. 
+                     specified the key is read from STDIN.
 ```
 ### Example 1
 BIP32 [Test Vector 1](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki#test-vector-1) Chain m/0H, public derivation
