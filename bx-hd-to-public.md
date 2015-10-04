@@ -20,6 +20,8 @@ Arguments (positional):
 HD_PRIVATE_KEY       The HD private key. If not specified the key is read
                      from STDIN. 
 ```
+This command does not validate the private key version.
+
 ### Example 1
 BIP32 [Test Vector 1](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki#test-vector-1) Chain m
 ```sh
